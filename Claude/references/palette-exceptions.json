@@ -1,0 +1,26 @@
+{
+  "_comment": "System-color slots exempt from Option C 8-color palette enforcement. These are intentional design exceptions documented in visual-design-bible.md §2a and §11.",
+  "exceptions": [
+    {
+      "color_hex": "#7B4FA6",
+      "color_rgb": [123, 79, 166],
+      "slot_name": "stake.purple",
+      "reason": "Purple Stake identity color — deliberate system-color slot, not content palette. Documented in visual-design-bible.md §11 and design-amendment-proposal-v0.5.md decision #13.",
+      "applies_to_patterns": [
+        "ui/stake_purple*.png",
+        "ui/stake_badge_purple*.png"
+      ]
+    },
+    {
+      "color_hex": "#5DD9E8",
+      "color_rgb": [93, 217, 232],
+      "slot_name": "accent.crystal",
+      "reason": "Crystal accent used in UI system elements (Hex Engine glow, totem highlight). This IS a canonical Option C color (CRYSTAL) — listed here as explicit documentation that it is the system-accent slot.",
+      "applies_to_patterns": [
+        "ui/*.png",
+        "effects/*.png"
+      ]
+    }
+  ],
+  "strict_mode_note": "When --strict is passed to palette_validator.py, ALL exceptions are ignored and every pixel must match the 8-color Option C palette exactly. Use --strict for final content art CI; omit for UI/system-color assets."
+}

@@ -1,0 +1,23 @@
+{
+  "godot": {
+    "executable": "godot",
+    "version": "4.x",
+    "default_renderer": "gl_compatibility"
+  },
+  "python": {
+    "executable": "python3",
+    "required_packages": ["Pillow"]
+  },
+  "pixel_art": {
+    "default_tile_size": 32,
+    "default_character_size": [32, 48],
+    "default_palette": "endesga32",
+    "preview_scale": 8,
+    "grid_color": [128, 128, 128, 80]
+  },
+  "project": {
+    "games_dir": "/Volumes/ProjectData/GameDev/Games",
+    "claude_dir": "/Volumes/ProjectData/GameDev/Claude",
+    "shared_dir": "/Volumes/ProjectData/GameDev/SharedAssets"
+  }
+}
